@@ -36,13 +36,13 @@
 
 I build tools for trading and risk across onchain venues.
 
-```mermaid
-flowchart LR
-    U[User deposits] --> T[Tenbin index wallet]
-    T -->|same price, 0 wei apart| V4[Uniswap v4]
-    T -->|same price, 0 wei apart| AQ[1inch Aqua]
-    S[Solana tokenized stocks] --> A[Afterhours risk desk]
-    W[Solana wallets] --> SE[Sentra risk engine]
+```text
+User deposits ──▶ Tenbin index wallet
+                    ├──▶ Uniswap v4   (same price)
+                    └──▶ 1inch Aqua   (same price)
+
+Solana tokenized stocks ──▶ Afterhours risk desk
+Solana wallets          ──▶ Sentra risk engine
 ```
 
 - 🦄 **Uniswap v4 hooks:** Ukiyo, an LVR swap and hedging hook built at the Uniswap Hook Incubator
@@ -62,7 +62,6 @@ flowchart LR
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abhist17&theme=transparent&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://nirzak-streak-stats.vercel.app/?user=Abhist17&theme=transparent&hide_border=true" />
 </p>
 
 ## 🤝 Let's build
@@ -76,7 +75,5 @@ flowchart LR
 <div align="center">
 
 *Break things → fix them → call it learning.*
-
-![Profile views](https://visitcount.itsvg.in/api?id=Abhist17&icon=8&color=1)
 
 </div>
