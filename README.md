@@ -6,7 +6,7 @@
 
 **Web3 builder** · DeFi & crypto markets · CS @ IIIT Nagpur (2028)
 
-[![LinkedIn]([https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhist-kamle-845079323/](https://www.linkedin.com/in/abhist-k-845079323/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhist-k-845079323/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/_abhist_)
 [![Website](https://img.shields.io/badge/abhistcodes.live-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abhistcodes.live/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhistcodes17@gmail.com)
