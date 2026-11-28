@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0220"/>
+      <stop offset="0.6" stop-color="#2a0845"/>
+      <stop offset="1" stop-color="#5a0f5c"/>
+    </linearGradient>
+    <pattern id="stars" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect x="6" y="8" width="2" height="2" fill="#ffffff" opacity="0.8"/>
+      <rect x="26" y="22" width="2" height="2" fill="#9945FF" opacity="0.9"/>
+      <rect x="18" y="4" width="2" height="2" fill="#14F195" opacity="0.6"/>
+    </pattern>
+    <pattern id="winA" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect x="3" y="3" width="6" height="8" fill="#14F195" opacity="0.9"/>
+      <rect x="11" y="9" width="3" height="4" fill="#FF2E88" opacity="0.8"/>
+    </pattern>
+    <pattern id="winB" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect x="4" y="4" width="5" height="6" fill="#FFD166" opacity="0.85"/>
+      <rect x="10" y="10" width="4" height="3" fill="#9945FF" opacity="0.9"/>
+    </pattern>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="24" height="1" fill="#14F195" opacity="0.25"/>
+      <rect x="0" y="0" width="1" height="24" fill="#14F195" opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <!-- sky -->
+  <rect width="1200" height="300" fill="url(#sky)"/>
+  <rect width="1200" height="300" fill="url(#stars)"/>
+
+  <!-- moon -->
+  <rect x="1080" y="30" width="60" height="60" fill="#FFD166" opacity="0.9"/>
+  <rect x="1094" y="44" width="12" height="12" fill="#e0a526" opacity="0.5"/>
+  <rect x="1120" y="62" width="8" height="8" fill="#e0a526" opacity="0.5"/>
+
+  <!-- skyline (back layer) -->
+  <rect x="600" y="120" width="60" height="130" fill="#1a0b3d"/>
+  <rect x="600" y="120" width="60" height="130" fill="url(#winB)" opacity="0.6"/>
+  <rect x="664" y="150" width="50" height="100" fill="#1a0b3d"/>
+  <rect x="664" y="150" width="50" height="100" fill="url(#winA)" opacity="0.5"/>
+
+  <!-- skyline (front layer) -->
+  <rect x="718" y="70" width="80" height="180" fill="#1d0c44"/>
+  <rect x="718" y="70" width="80" height="180" fill="url(#winA)"/>
+  <rect x="802" y="110" width="46" height="140" fill="#1a0b3d"/>
+  <rect x="802" y="110" width="46" height="140" fill="url(#winB)"/>
+  <rect x="852" y="40" width="70" height="210" fill="#220a4f"/>
+  <rect x="852" y="40" width="70" height="210" fill="url(#winA)"/>
+  <rect x="926" y="90" width="58" height="160" fill="#1d0c44"/>
+  <rect x="926" y="90" width="58" height="160" fill="url(#winB)"/>
+  <rect x="988" y="130" width="50" height="120" fill="#1a0b3d"/>
+  <rect x="988" y="130" width="50" height="120" fill="url(#winA)" opacity="0.7"/>
+  <rect x="1042" y="60" width="90" height="190" fill="#220a4f"/>
+  <rect x="1042" y="60" width="90" height="190" fill="url(#winB)"/>
+  <rect x="1136" y="100" width="64" height="150" fill="#1d0c44"/>
+  <rect x="1136" y="100" width="64" height="150" fill="url(#winA)"/>
+
+  <!-- neon sign on a tower -->
+  <rect x="868" y="70" width="36" height="16" fill="#FF2E88"/>
+  <rect x="874" y="75" width="24" height="6" fill="#0b0220"/>
+  <rect x="1060" y="90" width="54" height="16" fill="#14F195"/>
+  <rect x="1066" y="95" width="42" height="6" fill="#0b0220"/>
+
+  <!-- street / ground -->
+  <rect x="0" y="250" width="1200" height="50" fill="#12042a"/>
+  <rect x="0" y="250" width="1200" height="50" fill="url(#grid)"/>
+  <rect x="0" y="250" width="1200" height="3" fill="#14F195" opacity="0.8"/>
+
+  <!-- greeting -->
+  <text x="60" y="110" font-family="'Courier New', Consolas, monospace" font-size="46" font-weight="bold" fill="#14F195">Hi 👋, I'm Abhist</text>
+  <text x="60" y="148" font-family="'Courier New', Consolas, monospace" font-size="20" fill="#e0d4ff">Web3 builder · Solidity · Solana · Rust</text>
+  <text x="60" y="176" font-family="'Courier New', Consolas, monospace" font-size="16" fill="#FF2E88">Building onchain risk tools for DeFi markets</text>
+
+  <!-- terminal panel -->
+  <rect x="60" y="196" width="330" height="80" fill="#0f0524" stroke="#14F195" stroke-width="2"/>
+  <rect x="60" y="196" width="330" height="16" fill="#14F195" opacity="0.2"/>
+  <text x="72" y="236" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#14F195">$ anchor test</text>
+  <text x="72" y="258" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#FFD166">✔ tests green (for now)</text>
+</svg>
