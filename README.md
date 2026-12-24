@@ -21,6 +21,23 @@
 - 🌱 **Learning:** advanced Solidity, smart contract security, Anchor
 - 🧠 **Thinking about:** "What if the rules *were* the contract?"
 
+## 🌍 Open source
+
+| Project | What I work on | Merged PRs |
+| --- | --- | --- |
+| [**Music Blocks**](https://github.com/sugarlabs/musicblocks) (Sugar Labs) | Tuning systems beyond 12 notes, MusicXML and ABC import, rhythm timing | [50](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAbhist17+org%3Asugarlabs) |
+| [**Omi**](https://github.com/BasedHardware/omi) | Fixes in the ClickUp, Hive and Microsoft 365 apps | [8](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAbhist17+repo%3ABasedHardware%2Fomi) |
+| [**GraphQL Hive**](https://github.com/graphql-hive/console) | Workflows, Redis and ClickHouse configuration | [6](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAbhist17+repo%3Agraphql-hive%2Fconsole) |
+| [**Clarinet**](https://github.com/stx-labs/clarinet) (Stacks) | Clarity formatter, console and devnet, in Rust | [5](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAbhist17+repo%3Astx-labs%2Fclarinet) |
+
+A few I'm proud of:
+
+- [Pitch number 0 is C4 in every tuning](https://github.com/sugarlabs/musicblocks/pull/10509)
+- [Import every note of a MusicXML chord](https://github.com/sugarlabs/musicblocks/pull/9828)
+- [Stop the MusicXML importer from recursing forever](https://github.com/sugarlabs/musicblocks/pull/9489)
+
+In review: [a coin selection fix in Jam](https://github.com/joinmarket-webui/jam/pull/1765), a Bitcoin wallet, and [a scoring fix in skpro](https://github.com/sktime/skpro/pull/1450), a Python statistics library.
+
 ## 🚀 Featured projects
 
 | Project | What it does | Stack |
