@@ -25,11 +25,12 @@
 
 | Project | What I work on | Merged PRs |
 | --- | --- | --- |
-| [**Music Blocks**](https://github.com/sugarlabs/musicblocks) (Sugar Labs) | Tuning systems beyond 12 notes, MusicXML and ABC import, rhythm timing | [50](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAbhist17+org%3Asugarlabs) |
+| [**Music Blocks**](https://github.com/sugarlabs/musicblocks) (Sugar Labs) | Tuning systems beyond 12 notes, MusicXML and ABC import, rhythm timing | [51](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAbhist17+org%3Asugarlabs) |
 | [**Omi**](https://github.com/BasedHardware/omi) | Fixes in the ClickUp, Hive and Microsoft 365 apps | [8](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAbhist17+repo%3ABasedHardware%2Fomi) |
 | [**GraphQL Hive**](https://github.com/graphql-hive/console) | Workflows, Redis and ClickHouse configuration | [6](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAbhist17+repo%3Agraphql-hive%2Fconsole) |
 | [**Clarinet**](https://github.com/stx-labs/clarinet) (Stacks) | Clarity formatter, console and devnet, in Rust | [5](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAbhist17+repo%3Astx-labs%2Fclarinet) |
 | [**joinmarket-ng**](https://github.com/joinmarket-ng/joinmarket-ng) (Bitcoin) | Wallet dates and CoinJoin fee estimates, in Python | [2](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAbhist17+repo%3Ajoinmarket-ng%2Fjoinmarket-ng) |
+| [**Jam**](https://github.com/joinmarket-webui/jam) (Bitcoin) | Coin selection in the wallet, in TypeScript | [1](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAbhist17+repo%3Ajoinmarket-webui%2Fjam) |
 
 A few I'm proud of:
 
@@ -37,7 +38,7 @@ A few I'm proud of:
 - [Import every note of a MusicXML chord](https://github.com/sugarlabs/musicblocks/pull/9828)
 - [Stop the MusicXML importer from recursing forever](https://github.com/sugarlabs/musicblocks/pull/9489)
 
-In review: [a coin selection fix in Jam](https://github.com/joinmarket-webui/jam/pull/1765), a Bitcoin wallet, and [a scoring fix in skpro](https://github.com/sktime/skpro/pull/1450), a Python statistics library.
+In review: [a scoring fix in skpro](https://github.com/sktime/skpro/pull/1450), a Python statistics library.
 
 ## 🚀 Featured projects
 
