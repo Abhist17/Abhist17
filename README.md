@@ -29,6 +29,7 @@
 | [**Omi**](https://github.com/BasedHardware/omi) | Fixes in the ClickUp, Hive and Microsoft 365 apps | [8](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAbhist17+repo%3ABasedHardware%2Fomi) |
 | [**GraphQL Hive**](https://github.com/graphql-hive/console) | Workflows, Redis and ClickHouse configuration | [6](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAbhist17+repo%3Agraphql-hive%2Fconsole) |
 | [**Clarinet**](https://github.com/stx-labs/clarinet) (Stacks) | Clarity formatter, console and devnet, in Rust | [5](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAbhist17+repo%3Astx-labs%2Fclarinet) |
+| [**joinmarket-ng**](https://github.com/joinmarket-ng/joinmarket-ng) (Bitcoin) | Wallet dates and CoinJoin fee estimates, in Python | [2](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAbhist17+repo%3Ajoinmarket-ng%2Fjoinmarket-ng) |
 
 A few I'm proud of:
 
